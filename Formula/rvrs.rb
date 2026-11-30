@@ -1,28 +1,28 @@
 class Rvrs < Formula
   desc "traceroute, ping, MTR, dig and BGP in one binary"
   homepage "https://rvrs.dev"
-  version "0.17.35"
+  version "0.18.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/rvrs-dev/cli/releases/download/v0.17.35/rvrs-aarch64-apple-darwin.tar.gz"
-      sha256 "11117c9cdf57298318e28faaf589ee0ed67f3cf72e1b9cffd74ea98214fd7383"
+      url "https://github.com/rvrs-dev/cli/releases/download/v0.18.0/rvrs-aarch64-apple-darwin.tar.gz"
+      sha256 "c1776fe4aaec131e637ee1989e841a90a5b82eaaf49d5be92b9eec398b40e685"
     end
     on_intel do
-      url "https://github.com/rvrs-dev/cli/releases/download/v0.17.35/rvrs-x86_64-apple-darwin.tar.gz"
-      sha256 "fa8f177db23c8705c657a472d3a4a5ee30b6e640f6ccbfc0320262da9c69b9ff"
+      url "https://github.com/rvrs-dev/cli/releases/download/v0.18.0/rvrs-x86_64-apple-darwin.tar.gz"
+      sha256 "a27a603c19a99ba7966a9e4f57481ab022bbf88ae50686858d0a708ecc27640e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rvrs-dev/cli/releases/download/v0.17.35/rvrs-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "661e1c3fee6bfe0723f689ab54fec26a7a1cea3c1459c166727dafb6872dcd0a"
+      url "https://github.com/rvrs-dev/cli/releases/download/v0.18.0/rvrs-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "06e3b956be1a78c1bc7551d496cc2ea235994efb05196fa045aafd9454220c21"
     end
     on_intel do
-      url "https://github.com/rvrs-dev/cli/releases/download/v0.17.35/rvrs-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d4418b669ba6476d4402927944c88db3bdda9d787960eb46f30ed6f202c4e81f"
+      url "https://github.com/rvrs-dev/cli/releases/download/v0.18.0/rvrs-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "688303b12640cc784f044da4029854c7996c3124eda8b1f2e04533c07d7f572b"
     end
   end
 
